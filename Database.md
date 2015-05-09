@@ -5,3 +5,32 @@ The 'Database' is a set of flat JSON files that are combined to create a Javascr
   components: { ... }
 };```
 
+## Ships
+
+Every ship has it's own file as can be seen [here](https://github.com/cmmcleod/coriolis/tree/master/data/ships).
+
+```
+{
+  "anaconda": {  // Unique Ship Key / ID
+    "properties": { ... }, // Set of standard properties
+    "slots": {
+      "common": [
+        // Class size for each of the standard/common slots in the following order
+        // Power Plant, Thrusters, FSD, Lie Support, Power Distributor, Sensors, Fuel Tank
+      ],
+      "hardpoints": [
+        // Class size for each Hardpoint slot/mount in order of largest to lowest
+      ],
+      "internal": [
+        // Class size for each Internal Component slot in order of largest to lowest
+      ]
+    },
+    // 'Factory' default components
+    "defaults": {  // Arrays of component IDs used in the slot, 0 = Empty slot
+      "common": [ ... ],
+      "hardpoints": [ ... ],
+      "internal": [ ... ]
+    }
+  }
+}
+```
