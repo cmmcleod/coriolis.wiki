@@ -2,10 +2,10 @@
 
 ## Dependencies
 
-1. Node JS
-2. Gulp
-3. Bower
-4. Nginx (or another web server of your choice*)
+1. [Node JS](https://nodejs.org/)
+2. [Gulp](http://gulpjs.com/) - `npm install -g gulp`
+3. [Bower](http://bower.io/) - `npm install -g bower`
+4. [Nginx](http://nginx.org/) (Optional. Use the web server of your choice*)
 
 
 ## Setup
@@ -25,5 +25,5 @@ If nginx is install you can run `gulp serve` to use the `nginx.conf` provided. T
 
 Running `gulp dev` will build, serve, and then watch for changes.
 
-If you are using a different web server you can use `gulp build` and `gulp watch` to (re)generate the build folder as you make changes. It is recommended that the web server serve the build folder directly (as opposed to copying it's contents to another location).
+*If you are using a different web server you can use `gulp build` and `gulp watch` to (re)generate the build folder as you make changes. It is recommended that the web server serve the build folder directly (as opposed to copying it's contents to another location).
 
