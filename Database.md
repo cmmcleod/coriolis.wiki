@@ -5,6 +5,7 @@ The 'Database' is a set of flat JSON files that are combined to create a Javascr
   components: { ... }
 };```
 
+An update-to-date version of the database is always published here (http://coriolis.io/db.json)[coriolis.io/db.json]
 ## Ships
 
 Every ship has it's own file as can be seen [here](https://github.com/cmmcleod/coriolis/tree/master/data/ships).
