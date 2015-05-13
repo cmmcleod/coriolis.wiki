@@ -21,7 +21,7 @@ Running `gulp build` will generate all necessary files and assets and place them
 
 ## Hosting Locally
 
-If nginx is install you can run `gulp serve` to use the `nginx.conf` provided. This will run an instance of nginx and serve the build folder on port 3300.
+If nginx is installed you can run `gulp serve` to use the `nginx.conf` provided. This will run an instance of nginx and serve the build folder on port 3300.
 
 Running `gulp dev` will build, serve, and then watch for changes.
 
