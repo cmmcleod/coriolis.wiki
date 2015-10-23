@@ -1,5 +1,3 @@
-# Developer's Guide
-
 ## Dependencies
 
 1. [Node JS](https://nodejs.org/)
