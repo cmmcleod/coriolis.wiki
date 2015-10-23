@@ -13,6 +13,7 @@
 ```
 npm install
 bower install
+git submodule update --init 
 ```
 
 ## Building
